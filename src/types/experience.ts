@@ -1,7 +1,8 @@
 export interface Experience {
-  company: string;
-  role: string;
   period: string;
-  highlights: string[];
-  stack: string[];
+  role: string;
+  organization: string;
+  description: string;
+  bullets: string[];
+  highlighted: boolean;
 }

@@ -1,52 +1,73 @@
-export interface ExperienceContent {
-  company: string;
-  role: string;
-  period: string;
-  highlights: string[];
+import type { CaseStudy } from "@/types/case-study";
+import type { Experience } from "@/types/experience";
+import type { ImpactMetric } from "@/types/metric";
+import type { StackGroup } from "@/types/stack-group";
+
+export interface ProjectCopy {
+  displayName: string;
+  description: string;
+}
+
+export interface HowItem {
+  index: string;
+  title: string;
+  description: string;
 }
 
 export interface Translation {
   nav: {
-    about: string;
-    experience: string;
+    work: string;
     projects: string;
+    stack: string;
+    experience: string;
     contact: string;
-    resume: string;
   };
   hero: {
-    greeting: string;
-    name: string;
-    role: string;
-    tagline: string;
+    eyebrow: string;
+    statement: string;
+    subtitle: string;
     primaryCta: string;
     secondaryCta: string;
   };
-  about: {
-    title: string;
-    paragraphs: string[];
-    skillsTitle: string;
+  impact: {
+    metrics: ImpactMetric[];
   };
-  experience: {
+  work: {
     title: string;
-    items: ExperienceContent[];
+    subtitle: string;
+    problemLabel: string;
+    solutionLabel: string;
+    resultLabel: string;
+    cases: CaseStudy[];
   };
   projects: {
     title: string;
     subtitle: string;
-    featuredTag: string;
-    viewRepo: string;
-    viewLive: string;
+    featuredLabel: string;
+    repoLabel: string;
+    demoLabel: string;
     loading: string;
-    error: string;
-    empty: string;
+    entries: Record<string, ProjectCopy>;
   };
-  contact: {
+  how: {
     title: string;
     subtitle: string;
-    downloadResume: string;
+    items: HowItem[];
+  };
+  stack: {
+    title: string;
+    groups: StackGroup[];
+  };
+  experience: {
+    title: string;
+    items: Experience[];
+  };
+  contact: {
+    heading: string;
+    subtitle: string;
+    resumeLabel: string;
   };
   footer: {
-    builtWith: string;
-    rights: string;
+    tagline: string;
   };
 }
