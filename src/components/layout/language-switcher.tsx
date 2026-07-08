@@ -1,38 +1,33 @@
-import type { Language, LanguageOption } from "@/types/language";
+import type { Language } from "@/types/language";
 import { useLanguage } from "@/hooks/use-language";
 
-const options: LanguageOption[] = [
-  { code: "pt", label: "PT", flag: "🇧🇷" },
-  { code: "en", label: "EN", flag: "🇺🇸" },
-  { code: "es", label: "ES", flag: "🇪🇸" },
-];
+const options: Language[] = ["en", "pt"];
 
 export function LanguageSwitcher() {
   const { language, setLanguage } = useLanguage();
 
-  function handleSelect(next: Language) {
-    setLanguage(next);
-  }
-
   return (
-    <div className="language-switcher" role="group" aria-label="Language">
+    <div
+      className="flex items-center gap-0.5 rounded-full border border-edge/40 p-[3px] font-mono text-xs"
+      role="group"
+      aria-label="Language"
+    >
       {options.map(function renderOption(option) {
-        const isActive = option.code === language;
+        const isActive = option === language;
 
         return (
           <button
-            key={option.code}
+            key={option}
             type="button"
+            onClick={() => setLanguage(option)}
+            aria-pressed={isActive}
             className={
               isActive
-                ? "language-switcher__button language-switcher__button--active"
-                : "language-switcher__button"
+                ? "cursor-pointer rounded-full bg-accent px-3 py-1.5 font-medium text-night"
+                : "cursor-pointer rounded-full bg-transparent px-3 py-1.5 font-medium text-muted"
             }
-            onClick={() => handleSelect(option.code)}
-            aria-pressed={isActive}
           >
-            <span aria-hidden="true">{option.flag}</span>
-            {option.label}
+            {option.toUpperCase()}
           </button>
         );
       })}
