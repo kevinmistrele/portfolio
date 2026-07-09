@@ -1,6 +1,7 @@
 import type { Project } from "@/types/project";
 
 export const featuredProjectNames: string[] = [
+  "frontend-agent-base",
   "finora-financeiro",
   "game-wingman-buddy",
   "My-Focus",
@@ -10,6 +11,19 @@ export const featuredProjectNames: string[] = [
 ];
 
 export const fallbackProjects: Project[] = [
+  {
+    id: 0,
+    name: "frontend-agent-base",
+    description:
+      "React + TypeScript base engineered for AI-agent collaboration: feature-based architecture with lint-enforced boundaries, agent workflow docs (AGENTS.md), per-feature i18n, feature flags, opt-in recipes, and full CI quality gates.",
+    language: "TypeScript",
+    topics: ["react", "typescript", "ai-agents", "architecture"],
+    stars: 0,
+    repositoryUrl: "https://github.com/kevinmistrele/frontend-agent-base",
+    homepageUrl: null,
+    updatedAt: new Date().toISOString(),
+    featured: true,
+  },
   {
     id: 1,
     name: "finora-financeiro",
