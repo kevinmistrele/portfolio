@@ -1,16 +1,43 @@
 import type { Project } from "@/types/project";
 
 export const featuredProjectNames: string[] = [
+  "tenant-forge",
+  "demo-webrtc",
   "frontend-agent-base",
   "finora-financeiro",
   "game-wingman-buddy",
   "My-Focus",
   "secure-auth-system",
   "standard-web-seed",
-  "secure-auth-system-backend",
 ];
 
 export const fallbackProjects: Project[] = [
+  {
+    id: 100,
+    name: "tenant-forge",
+    description:
+      "Config-driven multi-tenant architecture: one React codebase serving multiple branded tenants from normalized JSON config — theme, features, forms and content switch without a rebuild.",
+    language: "TypeScript",
+    topics: ["react", "typescript", "multi-tenant", "architecture"],
+    stars: 0,
+    repositoryUrl: "https://github.com/kevinmistrele/tenant-forge",
+    homepageUrl: null,
+    updatedAt: new Date().toISOString(),
+    featured: true,
+  },
+  {
+    id: 101,
+    name: "demo-webrtc",
+    description:
+      "Dropbeam — peer-to-peer file transfer over WebRTC with QR code pairing. Files go device-to-device and never touch a server; only signaling metadata passes through a minimal relay.",
+    language: "TypeScript",
+    topics: ["webrtc", "react", "p2p", "typescript"],
+    stars: 0,
+    repositoryUrl: "https://github.com/kevinmistrele/demo-webrtc",
+    homepageUrl: null,
+    updatedAt: new Date().toISOString(),
+    featured: true,
+  },
   {
     id: 0,
     name: "frontend-agent-base",
@@ -67,9 +94,9 @@ export const fallbackProjects: Project[] = [
     id: 4,
     name: "secure-auth-system",
     description:
-      "Full authentication system with JWT sessions, email verification, and password recovery. React 19 frontend with shadcn/ui, Zod validation, and a dedicated Express + MongoDB backend.",
+      "Full-stack authentication system: React 19 frontend with shadcn/ui and Zod, plus an Express + MongoDB REST API covering registration, login, JWT sessions, email verification, and password recovery.",
     language: "TypeScript",
-    topics: ["react", "authentication", "jwt", "zod"],
+    topics: ["react", "express", "mongodb", "jwt", "zod"],
     stars: 0,
     repositoryUrl: "https://github.com/kevinmistrele/secure-auth-system",
     homepageUrl: null,
@@ -85,19 +112,6 @@ export const fallbackProjects: Project[] = [
     topics: ["react", "typescript", "boilerplate", "playwright"],
     stars: 0,
     repositoryUrl: "https://github.com/kevinmistrele/standard-web-seed",
-    homepageUrl: null,
-    updatedAt: new Date().toISOString(),
-    featured: true,
-  },
-  {
-    id: 6,
-    name: "secure-auth-system-backend",
-    description:
-      "REST API for full authentication lifecycle — registration, login, JWT sessions, email verification, and password recovery. Built with Express, MongoDB, bcrypt, and Nodemailer.",
-    language: "TypeScript",
-    topics: ["nodejs", "express", "mongodb", "jwt"],
-    stars: 0,
-    repositoryUrl: "https://github.com/kevinmistrele/secure-auth-system-backend",
     homepageUrl: null,
     updatedAt: new Date().toISOString(),
     featured: true,

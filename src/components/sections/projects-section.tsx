@@ -6,11 +6,13 @@ import { useLanguage } from "@/hooks/use-language";
 import { useProjects } from "@/hooks/use-projects";
 
 const displayOrder = [
-  "My-Focus",
+  "tenant-forge",
+  "demo-webrtc",
+  "frontend-agent-base",
   "finora-financeiro",
+  "My-Focus",
   "game-wingman-buddy",
   "secure-auth-system",
-  "secure-auth-system-backend",
   "standard-web-seed",
 ];
 
