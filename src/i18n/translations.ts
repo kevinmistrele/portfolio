@@ -135,6 +135,16 @@ export const translations: Record<Language, Translation> = {
       demoLabel: "Demo",
       loading: "Loading projects…",
       entries: {
+        "tenant-forge": {
+          displayName: "Tenant Forge",
+          description:
+            "Config-driven multi-tenant architecture: one React codebase serving multiple branded tenants from JSON config — theme, features and forms switch with no rebuild. A simplified, open-source take on the pattern I engineered at Portal Telemedicina, where it cut client onboarding by 97%.",
+        },
+        "demo-webrtc": {
+          displayName: "Dropbeam",
+          description:
+            "Peer-to-peer file transfer over WebRTC with QR code pairing — files go device-to-device and never touch a server. A simplified, open-source take on the serverless transfer solution I shipped in production.",
+        },
         "My-Focus": {
           displayName: "My Focus",
           description:
@@ -153,12 +163,7 @@ export const translations: Record<Language, Translation> = {
         "secure-auth-system": {
           displayName: "Secure Auth System",
           description:
-            "Full authentication system: JWT sessions, email verification and password recovery, built with React 19, shadcn/ui and Zod.",
-        },
-        "secure-auth-system-backend": {
-          displayName: "Secure Auth System API",
-          description:
-            "REST API for the full authentication lifecycle: registration, login, JWT sessions, email verification and password recovery.",
+            "Full-stack authentication: React 19 frontend with shadcn/ui and Zod, plus an Express + MongoDB API covering registration, login, JWT sessions, email verification and password recovery.",
         },
         "standard-web-seed": {
           displayName: "Standard Web Seed",
@@ -393,6 +398,16 @@ export const translations: Record<Language, Translation> = {
       demoLabel: "Demo",
       loading: "Carregando projetos…",
       entries: {
+        "tenant-forge": {
+          displayName: "Tenant Forge",
+          description:
+            "Arquitetura multi-tenant orientada a configuração: um único codebase React servindo múltiplos tenants com marcas próprias via config JSON — tema, features e formulários mudam sem rebuild. Versão open-source simplificada do padrão que projetei na Portal Telemedicina, onde reduziu o onboarding de clientes em 97%.",
+        },
+        "demo-webrtc": {
+          displayName: "Dropbeam",
+          description:
+            "Transferência de arquivos peer-to-peer via WebRTC com pareamento por QR Code — os arquivos vão de dispositivo a dispositivo sem tocar em servidor. Versão open-source simplificada da solução serverless que entreguei em produção.",
+        },
         "My-Focus": {
           displayName: "My Focus",
           description:
@@ -411,12 +426,7 @@ export const translations: Record<Language, Translation> = {
         "secure-auth-system": {
           displayName: "Secure Auth System",
           description:
-            "Sistema completo de autenticação: sessões JWT, verificação de email e recuperação de senha, com React 19, shadcn/ui e Zod.",
-        },
-        "secure-auth-system-backend": {
-          displayName: "Secure Auth System API",
-          description:
-            "API REST para o ciclo completo de autenticação: cadastro, login, sessões JWT, verificação de email e recuperação de senha.",
+            "Autenticação fullstack: frontend React 19 com shadcn/ui e Zod, mais API Express + MongoDB cobrindo cadastro, login, sessões JWT, verificação de email e recuperação de senha.",
         },
         "standard-web-seed": {
           displayName: "Standard Web Seed",
