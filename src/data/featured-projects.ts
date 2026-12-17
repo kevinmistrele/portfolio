@@ -1,6 +1,10 @@
 import type { Project } from "@/types/project";
 
 export const featuredProjectNames: string[] = [
+  "devcrew",
+  "ai-gateway",
+  "rag-document-api",
+  "2-agent-orchestrator",
   "tenant-forge",
   "demo-webrtc",
   "frontend-agent-base",
@@ -12,6 +16,58 @@ export const featuredProjectNames: string[] = [
 ];
 
 export const fallbackProjects: Project[] = [
+  {
+    id: 102,
+    name: "devcrew",
+    description:
+      "Desktop app (Tauri + React + Rust) where specialized AI agents read real code, open real GitHub pull requests and review each other in a safety-gated Dev ↔ QA loop.",
+    language: "TypeScript",
+    topics: ["ai-agents", "tauri", "react", "rust"],
+    stars: 0,
+    repositoryUrl: "https://github.com/kevinmistrele/devcrew",
+    homepageUrl: null,
+    updatedAt: new Date().toISOString(),
+    featured: true,
+  },
+  {
+    id: 104,
+    name: "ai-gateway",
+    description:
+      "Production-shaped gateway in front of the Claude API: SSE streaming, Redis rate limiting, Postgres cost/token tracking and automatic model fallback.",
+    language: "TypeScript",
+    topics: ["nestjs", "claude-api", "redis", "postgresql"],
+    stars: 0,
+    repositoryUrl: "https://github.com/kevinmistrele/ai-gateway",
+    homepageUrl: null,
+    updatedAt: new Date().toISOString(),
+    featured: true,
+  },
+  {
+    id: 105,
+    name: "rag-document-api",
+    description:
+      "FastAPI RAG service: upload PDFs and ask questions answered from retrieved chunks, with cited sources.",
+    language: "Python",
+    topics: ["rag", "fastapi", "python", "llm"],
+    stars: 0,
+    repositoryUrl: "https://github.com/kevinmistrele/rag-document-api",
+    homepageUrl: null,
+    updatedAt: new Date().toISOString(),
+    featured: true,
+  },
+  {
+    id: 103,
+    name: "2-agent-orchestrator",
+    description:
+      "Spec-driven multi-agent pipeline in Python: Planner, Executor and Reviewer agents with shared state and an execution trace.",
+    language: "Python",
+    topics: ["ai-agents", "python", "multi-agent", "orchestration"],
+    stars: 0,
+    repositoryUrl: "https://github.com/kevinmistrele/2-agent-orchestrator",
+    homepageUrl: null,
+    updatedAt: new Date().toISOString(),
+    featured: true,
+  },
   {
     id: 100,
     name: "tenant-forge",
