@@ -3,14 +3,14 @@
 Interactive 3D portfolio built with React, Three.js and TypeScript. It presents my
 profile, experience and contact details, lets visitors download my resume, and shows a
 **live preview of my GitHub projects** fetched directly from the GitHub API. The whole
-interface supports **three languages** (Portuguese, English and Spanish) with the choice
+interface supports **two languages** (Portuguese and English) with the choice
 persisted in the browser.
 
 ## Features
 
 - Animated 3D hero scene (react-three-fiber + drei)
 - Live GitHub project previews with featured selection and graceful fallback
-- Multi-language UI: PT / EN / ES
+- Multi-language UI: PT / EN
 - Downloadable resume per language (PDF)
 - Experience timeline, skills and contact section
 - Smooth scroll-reveal animations (framer-motion)
@@ -56,7 +56,7 @@ is unavailable, the `fallbackProjects` list is shown instead.
 ## Resume files
 
 Place your PDFs in `public/resume/` (already included):
-`Kevin-Mistrele-Curriculo-PT.pdf`, `Kevin-Mistrele-Resume-EN.pdf`, `Kevin-Mistrele-CV-ES.pdf`.
+`Kevin-Mistrele-Curriculo-PT.pdf` and `Kevin-Mistrele-Resume-EN.pdf`.
 
 ## Publish on GitHub
 

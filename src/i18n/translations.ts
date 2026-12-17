@@ -305,7 +305,7 @@ export const translations: Record<Language, Translation> = {
     },
     contact: {
       heading: "Open to new opportunities",
-      subtitle: "Currently exploring senior front-end roles in healthtech and beyond.",
+      subtitle: "Currently exploring senior full-stack and front-end roles where applied AI is part of how the product gets built.",
       resumeLabel: "Download resume",
     },
     footer: {
@@ -614,7 +614,7 @@ export const translations: Record<Language, Translation> = {
     },
     contact: {
       heading: "Aberto a novas oportunidades",
-      subtitle: "Buscando atualmente posições sênior de front-end em healthtech e além.",
+      subtitle: "Buscando posições sênior full-stack e front-end em que IA aplicada faça parte de como o produto é construído.",
       resumeLabel: "Baixar currículo",
     },
     footer: {
