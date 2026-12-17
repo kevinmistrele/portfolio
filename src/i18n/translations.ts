@@ -11,11 +11,11 @@ export const translations: Record<Language, Translation> = {
       contact: "Contact",
     },
     hero: {
-      eyebrow: "Front-End Software Engineer",
+      eyebrow: "Full-Stack Software Engineer · Front-End & Applied AI",
       statement:
         "I build resilient, high-performance interfaces where UI failures have real consequences.",
       subtitle:
-        "4+ years shipping production React, Angular, TypeScript and Node.js — from healthtech platforms supporting thousands of daily medical exams to full-stack products delivered end to end for independent clients.",
+        "4+ years shipping production React, Angular, TypeScript and Node.js on healthtech platforms supporting thousands of daily medical exams — working AI-natively, with a team of AI agents that implements, tests, reviews and opens pull requests from written specs.",
       primaryCta: "View work",
       secondaryCta: "Get in touch",
     },
@@ -59,6 +59,28 @@ export const translations: Record<Language, Translation> = {
       solutionLabel: "Solution —",
       resultLabel: "Result —",
       cases: [
+        {
+          organization: "Portal Telemedicina",
+          period: "2026",
+          title: "AI agent team for the engineering workflow",
+          problem:
+            "Specs, implementation, review, QA handoff and releases depended on manual coordination across GitHub, ClickUp and Slack.",
+          solution:
+            "Built an ecosystem of 9 specialized agents and ~40 skills on Claude Code and Codex, plus an analytics SDK with a built-in MCP server so assistants query the real event catalog.",
+          result: "Features move from spec to pull request, QA and release through automation instead of manual coordination.",
+          stack: ["Claude Code", "OpenAI Codex", "MCP", "TypeScript"],
+        },
+        {
+          organization: "Portal Telemedicina",
+          period: "2026",
+          title: "Angular → React 19 migration and HC config service",
+          problem:
+            "The physician profile lived in a legacy Angular app, and each health program's configuration was scattered in Firestore with no audit trail.",
+          solution:
+            "Drove the consultation room migration to React 19 (pnpm monorepo, Redux Toolkit) and built hc-config-api on Fastify + PostgreSQL with before/after audit logs and live updates over SSE.",
+          result: "A modern physician flow covered by ~300 E2E scenarios that caught real production bugs.",
+          stack: ["React 19", "Fastify", "PostgreSQL", "CodeceptJS"],
+        },
         {
           organization: "Portal Telemedicina",
           period: "2024 — present",
@@ -135,6 +157,16 @@ export const translations: Record<Language, Translation> = {
       demoLabel: "Demo",
       loading: "Loading projects…",
       entries: {
+        devcrew: {
+          displayName: "DevCrew",
+          description:
+            "Desktop app (Tauri + React + Rust) where specialized AI agents read real code, propose diffs, open real GitHub pull requests and review each other in a safety-gated Dev ↔ QA loop — with Claude and GPT behind a controlled fallback, and the merge decision always yours.",
+        },
+        "2-agent-orchestrator": {
+          displayName: "Multi-Agent Orchestrator",
+          description:
+            "Spec-driven Python pipeline with Planner, Executor and Reviewer agents sharing state, an execution trace and a review loop before a task is closed.",
+        },
         "tenant-forge": {
           displayName: "Tenant Forge",
           description:
@@ -186,13 +218,13 @@ export const translations: Record<Language, Translation> = {
           index: "02",
           title: "AI-native workflow",
           description:
-            "Custom orchestration with Claude Code and OpenAI Codex for investigation, implementation, automated code review and PR creation.",
+            "A team of specialized agents on Claude Code and OpenAI Codex — investigation, implementation, E2E evidence, code review, PRs and releases — grounded in business docs and MCP servers.",
         },
         {
           index: "03",
           title: "Tested, shipped, iterated",
           description:
-            "Jest, RTL, Vitest and Playwright backing CI/CD pipelines inside Agile/Scrum teams.",
+            "CodeceptJS, Playwright, Vitest, Jest and MSW backing CI/CD pipelines inside Agile/Scrum teams.",
         },
       ],
     },
@@ -201,19 +233,23 @@ export const translations: Record<Language, Translation> = {
       groups: [
         {
           name: "Frontend",
-          items: ["React", "Angular", "TypeScript", "Next.js", "RxJS", "TailwindCSS", "Radix", "shadcn/ui"],
+          items: ["React 19", "Angular", "TypeScript", "Next.js", "Redux Toolkit", "RxJS", "TailwindCSS", "shadcn/ui"],
         },
         {
           name: "Backend",
-          items: ["Node.js", "NestJS", "Express", "Prisma", "PostgreSQL", "MongoDB", "Supabase", "Firebase"],
+          items: ["Node.js", "NestJS", "Fastify", "Prisma", "PostgreSQL", "Redis", "GraphQL", "Firebase"],
         },
         {
           name: "Quality",
-          items: ["Jest", "RTL", "Vitest", "Playwright", "WCAG"],
+          items: ["CodeceptJS", "Playwright", "Vitest", "Jest", "MSW", "WCAG"],
+        },
+        {
+          name: "AI",
+          items: ["Claude Code", "OpenAI Codex", "Claude API", "MCP", "Multi-agent", "RAG"],
         },
         {
           name: "Tools",
-          items: ["Git", "Docker", "CI/CD", "Vite", "Claude Code", "Codex"],
+          items: ["Git", "Docker", "Kubernetes", "GitHub Actions", "Vite", "Sentry"],
         },
       ],
     },
@@ -222,13 +258,13 @@ export const translations: Record<Language, Translation> = {
       items: [
         {
           period: "2024 — Present",
-          role: "Front-End Software Engineer",
+          role: "Front-End Engineer",
           organization: "Portal Telemedicina",
-          description: "Resilient, high-availability interfaces for telemedicine at scale.",
+          description: "Resilient telemedicine interfaces at scale, built with an AI-native workflow.",
           bullets: [
-            "Interfaces supporting thousands of daily medical exams, across Angular and React",
-            "Design System refactor with TailwindCSS + TypeScript — 30% fewer UI bugs",
-            "WCAG accessibility compliance in a regulated medical environment",
+            "9 specialized AI agents and ~40 skills taking features from spec to PR, QA and release",
+            "Physician profile migration from Angular to React 19; HC config service on Fastify + PostgreSQL",
+            "~300 E2E scenarios with automatic evidence; Design System refactor — 30% fewer UI bugs",
           ],
           highlighted: true,
         },
@@ -275,11 +311,11 @@ export const translations: Record<Language, Translation> = {
       contact: "Contato",
     },
     hero: {
-      eyebrow: "Engenheiro de Software Front-End",
+      eyebrow: "Engenheiro de Software Full-Stack · Front-End & IA Aplicada",
       statement:
         "Eu construo interfaces resilientes e de alta performance, onde falhas de UI têm consequências reais.",
       subtitle:
-        "4+ anos entregando React, Angular, TypeScript e Node.js em produção — de plataformas de healthtech que sustentam milhares de exames médicos diários a produtos full-stack entregues de ponta a ponta para clientes independentes.",
+        "4+ anos entregando React, Angular, TypeScript e Node.js em produção em plataformas de healthtech que sustentam milhares de exames médicos diários — trabalhando de forma AI-native, com um time de agentes de IA que implementa, testa, revisa e abre pull requests a partir de especificações.",
       primaryCta: "Ver projetos",
       secondaryCta: "Entrar em contato",
     },
@@ -323,6 +359,28 @@ export const translations: Record<Language, Translation> = {
       solutionLabel: "Solução —",
       resultLabel: "Resultado —",
       cases: [
+        {
+          organization: "Portal Telemedicina",
+          period: "2026",
+          title: "Time de agentes de IA no fluxo de engenharia",
+          problem:
+            "Specs, implementação, review, homologação de QA e releases dependiam de coordenação manual entre GitHub, ClickUp e Slack.",
+          solution:
+            "Ecossistema de 9 agentes especializados e ~40 skills sobre Claude Code e Codex, mais um SDK de analytics com servidor MCP embutido para que os assistentes consultem o catálogo de eventos real.",
+          result: "Features vão da spec ao pull request, à homologação e ao release por automação, sem coordenação manual.",
+          stack: ["Claude Code", "OpenAI Codex", "MCP", "TypeScript"],
+        },
+        {
+          organization: "Portal Telemedicina",
+          period: "2026",
+          title: "Migração Angular → React 19 e serviço de configuração de HC",
+          problem:
+            "O perfil médico vivia em uma aplicação Angular legada, e a configuração de cada programa de saúde ficava no Firestore sem trilha de auditoria.",
+          solution:
+            "Conduzi a migração da sala de atendimento para React 19 (monorepo pnpm, Redux Toolkit) e construí o hc-config-api em Fastify + PostgreSQL, com auditoria antes/depois e atualização em tempo real via SSE.",
+          result: "Fluxo médico moderno coberto por ~300 cenários E2E que expuseram bugs reais de produção.",
+          stack: ["React 19", "Fastify", "PostgreSQL", "CodeceptJS"],
+        },
         {
           organization: "Portal Telemedicina",
           period: "2024 — atual",
@@ -398,6 +456,16 @@ export const translations: Record<Language, Translation> = {
       demoLabel: "Demo",
       loading: "Carregando projetos…",
       entries: {
+        devcrew: {
+          displayName: "DevCrew",
+          description:
+            "App desktop (Tauri + React + Rust) onde agentes de IA especializados leem código real, propõem diffs, abrem pull requests reais no GitHub e se revisam num loop Dev ↔ QA travado por segurança — com Claude e GPT atrás de um fallback controlado, e o merge sempre com você.",
+        },
+        "2-agent-orchestrator": {
+          displayName: "Multi-Agent Orchestrator",
+          description:
+            "Pipeline spec-driven em Python com agentes Planner, Executor e Reviewer compartilhando estado, trace da execução e loop de revisão antes de encerrar a tarefa.",
+        },
         "tenant-forge": {
           displayName: "Tenant Forge",
           description:
@@ -449,13 +517,13 @@ export const translations: Record<Language, Translation> = {
           index: "02",
           title: "Workflow nativo de IA",
           description:
-            "Orquestração customizada com Claude Code e OpenAI Codex para investigação, implementação, code review automatizado e abertura de PRs.",
+            "Um time de agentes especializados sobre Claude Code e OpenAI Codex — investigação, implementação, evidências E2E, code review, PRs e releases — apoiado em documentação de negócio e servidores MCP.",
         },
         {
           index: "03",
           title: "Testado, entregue, iterado",
           description:
-            "Jest, RTL, Vitest e Playwright sustentando pipelines de CI/CD em times Agile/Scrum.",
+            "CodeceptJS, Playwright, Vitest, Jest e MSW sustentando pipelines de CI/CD em times Agile/Scrum.",
         },
       ],
     },
@@ -464,19 +532,23 @@ export const translations: Record<Language, Translation> = {
       groups: [
         {
           name: "Frontend",
-          items: ["React", "Angular", "TypeScript", "Next.js", "RxJS", "TailwindCSS", "Radix", "shadcn/ui"],
+          items: ["React 19", "Angular", "TypeScript", "Next.js", "Redux Toolkit", "RxJS", "TailwindCSS", "shadcn/ui"],
         },
         {
           name: "Backend",
-          items: ["Node.js", "NestJS", "Express", "Prisma", "PostgreSQL", "MongoDB", "Supabase", "Firebase"],
+          items: ["Node.js", "NestJS", "Fastify", "Prisma", "PostgreSQL", "Redis", "GraphQL", "Firebase"],
         },
         {
           name: "Qualidade",
-          items: ["Jest", "RTL", "Vitest", "Playwright", "WCAG"],
+          items: ["CodeceptJS", "Playwright", "Vitest", "Jest", "MSW", "WCAG"],
+        },
+        {
+          name: "IA",
+          items: ["Claude Code", "OpenAI Codex", "Claude API", "MCP", "Multi-agente", "RAG"],
         },
         {
           name: "Ferramentas",
-          items: ["Git", "Docker", "CI/CD", "Vite", "Claude Code", "Codex"],
+          items: ["Git", "Docker", "Kubernetes", "GitHub Actions", "Vite", "Sentry"],
         },
       ],
     },
@@ -485,13 +557,13 @@ export const translations: Record<Language, Translation> = {
       items: [
         {
           period: "2024 — atual",
-          role: "Engenheiro de Software Front-End",
+          role: "Engenheiro Front-End",
           organization: "Portal Telemedicina",
-          description: "Interfaces resilientes e de alta disponibilidade para telemedicina em escala.",
+          description: "Interfaces resilientes para telemedicina em escala, construídas com um workflow AI-native.",
           bullets: [
-            "Interfaces que sustentam milhares de exames médicos diários, em Angular e React",
-            "Refatoração do Design System com TailwindCSS + TypeScript — 30% menos bugs de UI",
-            "Conformidade de acessibilidade WCAG em ambiente médico regulado",
+            "9 agentes de IA especializados e ~40 skills levando features da spec ao PR, à homologação e ao release",
+            "Migração do perfil médico de Angular para React 19; serviço de config de HC em Fastify + PostgreSQL",
+            "~300 cenários E2E com evidências automáticas; refatoração do Design System — 30% menos bugs de UI",
           ],
           highlighted: true,
         },

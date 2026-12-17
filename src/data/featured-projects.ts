@@ -1,6 +1,8 @@
 import type { Project } from "@/types/project";
 
 export const featuredProjectNames: string[] = [
+  "devcrew",
+  "2-agent-orchestrator",
   "tenant-forge",
   "demo-webrtc",
   "frontend-agent-base",
@@ -12,6 +14,32 @@ export const featuredProjectNames: string[] = [
 ];
 
 export const fallbackProjects: Project[] = [
+  {
+    id: 102,
+    name: "devcrew",
+    description:
+      "Desktop app (Tauri + React + Rust) where specialized AI agents read real code, open real GitHub pull requests and review each other in a safety-gated Dev ↔ QA loop.",
+    language: "TypeScript",
+    topics: ["ai-agents", "tauri", "react", "rust"],
+    stars: 0,
+    repositoryUrl: "https://github.com/kevinmistrele/devcrew",
+    homepageUrl: null,
+    updatedAt: new Date().toISOString(),
+    featured: true,
+  },
+  {
+    id: 103,
+    name: "2-agent-orchestrator",
+    description:
+      "Spec-driven multi-agent pipeline in Python: Planner, Executor and Reviewer agents with shared state and an execution trace.",
+    language: "Python",
+    topics: ["ai-agents", "python", "multi-agent", "orchestration"],
+    stars: 0,
+    repositoryUrl: "https://github.com/kevinmistrele/2-agent-orchestrator",
+    homepageUrl: null,
+    updatedAt: new Date().toISOString(),
+    featured: true,
+  },
   {
     id: 100,
     name: "tenant-forge",
