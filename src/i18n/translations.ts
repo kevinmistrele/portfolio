@@ -162,6 +162,16 @@ export const translations: Record<Language, Translation> = {
           description:
             "Desktop app (Tauri + React + Rust) where specialized AI agents read real code, propose diffs, open real GitHub pull requests and review each other in a safety-gated Dev ↔ QA loop — with Claude and GPT behind a controlled fallback, and the merge decision always yours.",
         },
+        "ai-gateway": {
+          displayName: "AI Gateway",
+          description:
+            "Production-shaped gateway in front of the Claude API (NestJS + Prisma): SSE streaming, Redis rate limiting, per-client cost and token tracking in Postgres, and automatic model fallback — the API key never leaves the backend.",
+        },
+        "rag-document-api": {
+          displayName: "RAG Document API",
+          description:
+            "FastAPI service to ask questions about PDFs: extraction, chunking with overlap, embeddings, top-k retrieval and answers with cited sources.",
+        },
         "2-agent-orchestrator": {
           displayName: "Multi-Agent Orchestrator",
           description:
@@ -460,6 +470,16 @@ export const translations: Record<Language, Translation> = {
           displayName: "DevCrew",
           description:
             "App desktop (Tauri + React + Rust) onde agentes de IA especializados leem código real, propõem diffs, abrem pull requests reais no GitHub e se revisam num loop Dev ↔ QA travado por segurança — com Claude e GPT atrás de um fallback controlado, e o merge sempre com você.",
+        },
+        "ai-gateway": {
+          displayName: "AI Gateway",
+          description:
+            "Gateway de produção na frente da API do Claude (NestJS + Prisma): streaming via SSE, rate limiting com Redis, custo e tokens por cliente no Postgres e fallback automático de modelo — a chave da API nunca sai do backend.",
+        },
+        "rag-document-api": {
+          displayName: "RAG Document API",
+          description:
+            "API FastAPI para perguntas sobre PDFs: extração, chunking com overlap, embeddings, busca top-k e respostas com as fontes citadas.",
         },
         "2-agent-orchestrator": {
           displayName: "Multi-Agent Orchestrator",
